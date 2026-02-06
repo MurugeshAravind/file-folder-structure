@@ -1,0 +1,17 @@
+:root {
+    font-family: sans-serif;
+    --bg-color: #D7DFBA;
+}
+body {
+    background: var(--bg-color);
+}
+.auto {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: fit-content;
+    width: fit-content;
+    max-width: 90dvw;
+    max-height: 90dvh;
+}
